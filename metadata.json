@@ -1,0 +1,9 @@
+{
+  "name": "Universum AI",
+  "description": "Ein hochentwickelter KI-Assistent namens Universum, basierend auf Google Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

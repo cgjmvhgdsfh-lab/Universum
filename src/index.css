@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@layer utilities {
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+  .typing-cursor::after {
+    content: '▊';
+    display: inline-block;
+    margin-left: 2px;
+    animation: blink 1s infinite;
+    color: #6366f1;
+    font-size: 0.9em;
+    vertical-align: middle;
+  }
+
+  /* ABCJS Audio Player Styles */
+  .abcjs-audio-container {
+    @apply mt-4 p-2 bg-zinc-50 rounded-xl border border-zinc-100 min-h-[50px] flex items-center justify-center;
+  }
+  
+  .abcjs-paper-container {
+    @apply min-h-[100px] w-full overflow-hidden;
+  }
+
+  .abcjs-paper-container svg {
+    @apply max-w-full h-auto;
+    overflow: visible;
+  }
+  
+  /* Make music notes and lines darker and more visible */
+  .abcjs-paper-container svg path {
+    stroke: #18181b !important;
+    fill: #18181b !important;
+  }
+  
+  .abcjs-paper-container svg text {
+    fill: #18181b !important;
+    font-weight: 600;
+  }
+  
+  .abcjs-inline-audio {
+    @apply w-full !bg-transparent !border-none !shadow-none;
+  }
+  
+  .abcjs-btn {
+    @apply !fill-zinc-600 hover:!fill-indigo-600 transition-colors cursor-pointer;
+  }
+}
